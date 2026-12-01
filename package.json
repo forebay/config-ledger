@@ -33,13 +33,13 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "esbuild": "^0.23.0",
-    "typescript": "^5.5.0",
-    "vitest": "^2.0.0"
+    "@types/node": "20.19.43",
+    "esbuild": "0.23.1",
+    "typescript": "5.9.3",
+    "vitest": "2.1.9"
   },
   "dependencies": {
-    "@intisy/bayonet": "^1.8.0",
-    "@intisy-ai/basekit": "^5.0.0"
+    "@intisy/bayonet": "1.8.0",
+    "@intisy-ai/basekit": "5.0.0"
   }
 }
